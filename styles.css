@@ -1,0 +1,154 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    margin-top: 44px;
+    margin-left: 76px;
+}
+
+.link-header{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 48px;
+    color: #989D9C;
+    margin-right: 23px;
+    cursor: pointer;
+}
+
+.link-header:hover{
+    opacity: 0.5;
+}
+
+.btn-LogIn{
+    width: 130px;
+    height: 41px;
+    border-radius: 50px;
+    background-color: #665AE1;
+    font-weight: 600;
+    font-size: 24px;
+    color: #FFFFFF;
+    border: none;
+    margin-top: 44px;
+    line-height: 48px;
+    cursor: pointer;
+}
+
+.section-image{
+    display: inline-block;
+}
+
+img{
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    margin-top: 144px ;
+    margin-right: 86px;
+}
+
+.section-text{
+    display: inline-block;
+}
+
+h1{
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100px;
+    color: #515151;
+}
+
+h3{
+    width: 448px;
+    height: 71px;
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 58px;
+    color: #515151;
+}
+
+p{
+    width: 515px;
+    height: 87px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 24px;
+    color: #848484;
+    text-align: justify;
+    margin-top: 32px;
+}
+
+.btn-Explore{
+    width: 239px;
+    height: 64px;
+    border-radius: 50px;
+    background-color: #ADFF00;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    color: #000000;
+    margin-top: 65px;
+    margin-bottom: 243px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px 0px #00000040;
+}
+
+.btn-Explore:hover{
+    opacity:0.7;
+}
+
+@media screen and (max-width: 1100px){
+
+    header{
+        display: none;
+    }
+
+    .section-image{
+        margin: 0;
+        padding: 0;
+        width: auto;
+        text-align: center;
+    }
+
+    img{
+        width: 354px;
+        height: 317px;
+        margin: 149px 22px 24px 14px
+    };
+
+    .section-text{
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    h1{
+        width: auto;
+        font-size: 50px;
+        line-height: 50px;
+        text-align: center;
+        margin: 24px 63px 7px 64px;
+    }
+
+    h3{
+        width: auto;
+        font-size: 30px;
+        line-height: 30px;
+        text-align: center;
+        margin: 7px 79px 17px;
+    }
+    
+
+    p{
+        display: none;
+    }
+
+    .btn-Explore{
+        margin: 17px 75px 133px;
+    }
+
+}
